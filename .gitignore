@@ -1,0 +1,7 @@
+# Local annotator (not for GitHub)
+person2/
+
+# System
+.DS_Store
+__pycache__/
+*.pyc
